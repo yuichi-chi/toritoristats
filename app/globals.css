@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+html {
+  color-scheme: dark;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.28) transparent;
+}
+
+html::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+html::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.28);
+  border: 3px solid transparent;
+  border-radius: 999px;
+  background-clip: padding-box;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: rgba(251, 146, 60, 0.8);
+  border: 3px solid transparent;
+  background-clip: padding-box;
+}
+
+html::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+body {
+  background:
+    radial-gradient(ellipse 70% 42% at 50% -12%, rgba(251, 113, 133, 0.28), transparent 55%),
+    radial-gradient(ellipse 40% 30% at 80% 0%, rgba(249, 115, 22, 0.18), transparent 50%),
+    #07060a;
+  color: #fafaf9;
+  font-family: "Segoe UI", "Yu Gothic UI", "Hiragino Sans", Meiryo, sans-serif;
+}
+
+::selection {
+  background: #fb7185;
+  color: #0c0a09;
+}
+
+.gradient-title {
+  background-image: linear-gradient(100deg, #ffedd5 0%, #fb923c 42%, #fb7185 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
